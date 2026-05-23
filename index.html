@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro-Scientific Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <div class="display-container">
+            <input type="text" id="operation-display" readonly>
+            <input type="text" id="current-display" readonly placeholder="0">
+        </div>
+        
+        <div class="buttons">
+            <button onclick="clearAll()" class="special top-row">AC</button>
+            <button onclick="toggleSign()" class="special top-row">+/-</button>
+            <button onclick="calculate科学('sin')" class="scientific">sin</button>
+            <button onclick="calculate科学('cos')" class="scientific">cos</button>
+            <button onclick="calculate科学('tan')" class="scientific">tan</button>
+
+            <button onclick="appendFunction('^')" class="scientific">xʸ</button>
+            <button onclick="calculate科学('sqrt')" class="scientific">√x</button>
+            <button onclick="calculate科学('log')" class="scientific">log</button>
+            <button onclick="calculate科学('ln')" class="scientific">ln</button>
+            <button onclick="appendFunction('!')" class="scientific">x!</button>
+
+            <button onclick="appendNumber('7')">7</button>
+            <button onclick="appendNumber('8')">8</button>
+            <button onclick="appendNumber('9')">9</button>
+            <button onclick="appendNumber('(')" class="scientific">(</button>
+            <button onclick="appendNumber(')')" class="scientific">)</button>
+
+            <button onclick="appendNumber('4')">4</button>
+            <button onclick="appendNumber('5')">5</button>
+            <button onclick="appendNumber('6')">6</button>
+            <button onclick="setOperator('*')" class="operator">×</button>
+            <button onclick="setOperator('/')" class="operator">÷</button>
+
+            <button onclick="appendNumber('1')">1</button>
+            <button onclick="appendNumber('2')">2</button>
+            <button onclick="appendNumber('3')">3</button>
+            <button onclick="setOperator('+')" class="operator">+</button>
+            <button onclick="setOperator('-')" class="operator">−</button>
+
+            <button onclick="appendConstant('pi')" class="scientific">π</button>
+            <button onclick="appendConstant('e')" class="scientific">e</button>
+            <button onclick="appendNumber('0')">0</button>
+            <button onclick="appendDecimal()">.</button>
+            <button onclick="calculateResult()" class="equal">=</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

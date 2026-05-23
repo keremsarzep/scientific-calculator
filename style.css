@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background: #0f172a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.calculator {
+    background: #1c1c1e;
+    padding: 24px;
+    border-radius: 28px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    width: 380px; /* Sabit dış genişlik */
+}
+
+.display-container {
+    background: #2c2c2e;
+    border-radius: 16px;
+    padding: 12px;
+    margin-bottom: 20px;
+    text-align: right;
+    height: 110px;
+}
+
+#operation-display {
+    width: 100%;
+    height: 30px;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #a1a1aa;
+    font-size: 18px;
+    font-weight: 400;
+    text-align: right;
+}
+
+#current-display {
+    width: 100%;
+    height: 60px;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #ffffff;
+    font-size: 44px;
+    font-weight: 300;
+    text-align: right;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); /* Tam olarak yan yana 5 eşit sütun */
+    gap: 12px; /* Butonlar arası boşluk */
+}
+
+button {
+    width: 100%;
+    aspect-ratio: 1; /* Kusursuz yuvarlak kalması için kare oran sağlıyoruz */
+    border: none;
+    outline: none;
+    border-radius: 50%;
+    font-size: 20px;
+    font-weight: 400;
+    background: #3a3a3c;
+    color: #ffffff;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background 0.15s, transform 0.1s ease;
+}
+
+button:hover {
+    background: #4a4a4c;
+}
+
+button:active {
+    transform: scale(0.92);
+}
+
+button.special.top-row {
+    background: #a5a5a5;
+    color: #000000;
+    font-weight: 500;
+}
+
+button.special.top-row:hover {
+    background: #d4d4d4;
+}
+
+button.scientific {
+    background: #505054;
+    font-size: 18px;
+}
+
+button.scientific:hover {
+    background: #636366;
+}
+
+button.operator {
+    background: #ff9f0a;
+    font-size: 26px;
+}
+
+button.operator:hover {
+    background: #f7b24a;
+}
+
+button.equal {
+    background: #ff9f0a;
+}
+
+button.equal:hover {
+    background: #f7b24a;
+}
